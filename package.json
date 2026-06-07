@@ -1,0 +1,22 @@
+{
+  "name": "codex-supabase-rls-review-skill",
+  "version": "0.1.0",
+  "description": "Codex skill for reviewing Supabase/Postgres RLS, Storage, SECURITY DEFINER, and view security changes.",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/structure.test.js"
+  },
+  "keywords": [
+    "codex",
+    "supabase",
+    "postgres",
+    "rls",
+    "security",
+    "skill"
+  ],
+  "author": "Sharwin Harkal",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
